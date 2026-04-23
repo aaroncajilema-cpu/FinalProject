@@ -1,0 +1,78 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    color: #1b1f3b;
+    margin: 0;
+}
+
+.header {
+    background-color: #1b1f3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.nav {
+    background-color: #c8102e;
+    text-align: center;
+    padding: 10px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.accomplishments-box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #1b1f3b;
+}
+
+.image-box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #c8102e;
+    text-align: center;
+}
+
+.video-box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid lightgray;
+    text-align: center;
+}
+
+.image-box img {
+    width: 300px;
+    max-width: 90%;
+    border: 3px solid #1b1f3b;
+}
+
+.video-link {
+    color: #c8102e;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1b1f3b;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.tableauPlaceholder {
+    margin-top: 10px;
+}
